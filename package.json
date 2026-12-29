@@ -1,0 +1,17 @@
+{
+  "name": "nodejs-checkpoint",
+  "version": "1.0.0",
+  "description": "Node.js guided exercises",
+  "scripts": {
+    "hello": "node hello-world.js",
+    "server": "node server.js",
+    "files": "node file-system.js",
+    "password": "node password-generator.js",
+    "email": "node email-sender.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.0.0",
+    "generate-password": "^1.7.1",
+    "nodemailer": "^7.0.0"
+  }
+}
